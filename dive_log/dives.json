@@ -34,11 +34,12 @@
     "deepest_dive_number": 323,
     "deepest_date": "2026-11-05",
     "photos_matched": 33,
-    "photos_unmatched": 51,
+    "photos_unmatched": 55,
     "photos_total_komodo_stills": 32,
     "photos_total_banda_stills": 16,
-    "photos_total_stills": 84,
-    "photos_total_raja_stills": 26
+    "photos_total_stills": 88,
+    "photos_total_raja_stills": 26,
+    "photos_total_amed_stills": 4
   },
   "trips": [
     {
@@ -3049,6 +3050,62 @@
       ],
       "map_stop": 17,
       "map_link": "https://mgmorra-oss.github.io/morra-trip-map/#stop-17"
+    },
+    {
+      "id": "day-2026-11-26",
+      "date": "2026-11-26",
+      "title": "Amed · 2026-11-26 · unmatched photos",
+      "notes": "Wayne color-corrected stills from Amed. No Amed dives are in the Garmin dive log yet (it ends at #345 on Nov 12), so these are kept as a day gallery; no dive or site name is assigned. Captions are Mary's photo names, not site names. Pinned to trip-map stop 18 (Amed).",
+      "photos": [
+        {
+          "src": "dive_log/photos/Blue_Spotted_Ray.jpg",
+          "name": "Blue Spotted Ray.JPG",
+          "caption": "Blue Spotted Ray",
+          "file_id": "1FkHpDbqGTBZZHy1g5G70Q5o8MV6JT4Sy",
+          "match_confidence": "unmatched",
+          "match_note": "Color-corrected EXIF not inside any logged dive window; no Garmin dive covers this day (dive log ends at #345 on Nov 12). Day gallery.",
+          "captured_at": "2026-11-26T10:24:39"
+        },
+        {
+          "src": "dive_log/photos/Banded_Sea_Snake.jpg",
+          "name": "Banded Sea Snake.JPG",
+          "caption": "Banded Sea Snake",
+          "file_id": "1DZ9dr3lu6bUhdVKIZ3fwYPl7yVHuiICT",
+          "match_confidence": "unmatched",
+          "match_note": "Color-corrected EXIF not inside any logged dive window; no Garmin dive covers this day (dive log ends at #345 on Nov 12). Day gallery.",
+          "captured_at": "2026-11-26T12:50:41"
+        }
+      ],
+      "map_stop": 18,
+      "map_link": "https://mgmorra-oss.github.io/morra-trip-map/#stop-18"
+    },
+    {
+      "id": "day-2026-11-27",
+      "date": "2026-11-27",
+      "title": "Amed · 2026-11-27 · unmatched photos",
+      "notes": "Wayne color-corrected stills from Amed. No Amed dives are in the Garmin dive log yet (it ends at #345 on Nov 12), so these are kept as a day gallery; no dive or site name is assigned. Captions are Mary's photo names, not site names. Pinned to trip-map stop 18 (Amed).",
+      "photos": [
+        {
+          "src": "dive_log/photos/Gino_at_Liberty_Wreck.jpg",
+          "name": "Gino at Liberty Wreck.JPG",
+          "caption": "Gino at Liberty Wreck",
+          "file_id": "1xtmUn9S3P4eKut-YdQ9zDgs528me0JAO",
+          "match_confidence": "unmatched",
+          "match_note": "Color-corrected EXIF not inside any logged dive window; no Garmin dive covers this day (dive log ends at #345 on Nov 12). Day gallery.",
+          "captured_at": "2026-11-27T09:40:35"
+        },
+        {
+          "src": "dive_log/photos/CuttleFish.jpg",
+          "name": "CuttleFish.JPG",
+          "caption": "CuttleFish",
+          "file_id": "1_RgzG3_GYnygPpWOJ06_uibCO8FIAH1h",
+          "match_confidence": "unmatched",
+          "match_note": "Color-corrected EXIF not inside any logged dive window; no Garmin dive covers this day (dive log ends at #345 on Nov 12). Day gallery.",
+          "captured_at": "2026-11-27T11:41:11"
+        }
+      ],
+      "map_stop": 18,
+      "map_link": "https://mgmorra-oss.github.io/morra-trip-map/#stop-18"
     }
   ],
   "photo_match": {
@@ -3059,7 +3116,7 @@
       "unmatched": "day gallery"
     },
     "matched": 33,
-    "unmatched": 51
+    "unmatched": 55
   },
   "fit_site_scan": {
     "scanned_zips": 45,
