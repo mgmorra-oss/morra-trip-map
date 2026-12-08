@@ -496,6 +496,7 @@ addEventListener('resize',lab);})();
 .leaflet-anim-pane{pointer-events:none!important}
 .leaflet-anim-pane *{pointer-events:none!important}
 .ai{position:absolute;left:0;top:0;width:30px;height:30px;margin:-15px 0 0 -15px;will-change:transform;filter:drop-shadow(0 0 2px rgba(255,240,205,.9)) drop-shadow(0 1px 1.5px rgba(40,20,0,.6))}
+.ai.train{width:46px;height:46px;margin:-23px 0 0 -23px}
 .ai svg{width:100%;height:100%;display:block}
 .ai.past{opacity:.55}
 .ait{position:absolute;left:0;top:0;width:5px;height:5px;margin:-2.5px 0 0 -2.5px;border-radius:50%;background:#6b3f16;will-change:transform,opacity}
@@ -533,7 +534,7 @@ legLayer.eachLayer(l=>{if(!(l instanceof L.Polyline)||!l.getTooltip())return;
   const dur=kind==='walk'?12000:Math.round(11000+Math.min(9000,Math.log10(1+km)*2500));
   const el=document.createElement('div');
   let trail=[];
-  if(kind!=='walk'){el.className='ai'+(m.past?' past':'');el.innerHTML=ICON[kind];pane.appendChild(el);
+  if(kind!=='walk'){el.className='ai'+(m.past?' past':'')+(kind==='train'?' train':'');el.innerHTML=ICON[kind];pane.appendChild(el);
     for(let i=0;i<6;i++){const t=document.createElement('div');t.className='ait';pane.appendChild(t);trail.push(t);}}
   A.push({ll,kind,dur,el,trail,phase:Math.random(),pts:null,cum:null,lastFoot:-1,past:m.past});
 });
